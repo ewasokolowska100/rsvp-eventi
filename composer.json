@@ -1,0 +1,7 @@
+{
+  "name": "dev/rsvp-eventi",
+  "type": "project",
+  "require": {
+    "guzzlehttp/guzzle": "^7.8"
+  }
+}
