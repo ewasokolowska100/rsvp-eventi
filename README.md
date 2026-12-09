@@ -16,4 +16,4 @@ A small RSVP and event reminder service for weddings and parties.
 
 Thank you! Your RSVP for the wedding on 12 July has been received: https://example.org/e/123
 
-Italy only. Transactional messages only. No marketing.
+Recipients in Italy. Transactional messages only. No marketing.
